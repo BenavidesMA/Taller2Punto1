@@ -24,13 +24,28 @@ public class Competidor {
         this.rankingMundial = rankingMundial;
         this.estatura = estatura;
         this.peso = peso;
+        this.puntos = 0; 
     }
+
     
-    public void actualizarRanking(int puntosObtenidos){
-    
+    public void actualizarRanking(int puntosObtenidos) {
+        this.puntos += puntosObtenidos;
+        if (puntos > 0) {
+            this.rankingMundial = Math.max(1, rankingMundial - (puntos / 100)); 
+        }
     }
-    
-    public String obtenerDatos(){
-    
+
+    public String obtenerDatos() {
+        return "Nombre: " + nombre +
+               ", Edad: " + edad +
+               ", País: " + pais +
+               ", Ranking mundial: " + rankingMundial +
+               ", Estatura: " + estatura +
+               " m, Peso: " + peso +
+               " kg, Puntos: " + puntos;
+    }
+
+    public String getNombre() {
+        return nombre;
     }
 }

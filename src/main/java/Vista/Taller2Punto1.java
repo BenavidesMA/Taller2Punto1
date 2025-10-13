@@ -3,7 +3,9 @@
  */
 
 package Vista;
-
+import Modelo.Competencia;
+import Modelo.Competidor;
+import Modelo.Equipo;
 /**
  *
  * @author Miguel
@@ -11,6 +13,7 @@ package Vista;
 public class Taller2Punto1 {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Punto 1");
+
     }
 }

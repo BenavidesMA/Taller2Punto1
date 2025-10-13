@@ -14,16 +14,29 @@ public class Equipo {
     private String pais;
     private List <Competidor> competidores;
 
+   
     public Equipo(String nombre, String pais) {
         this.nombre = nombre;
         this.pais = pais;
+        this.competidores = new ArrayList<>();
+    }
+
+    public void agregarCompetidor(Competidor c) {
+        competidores.add(c);
     }
     
-    public void agregarCompetidor(Competidor c){
+   public String obtenerDatosEquipo() {
+    String texto = "Equipo: " + nombre + " (" + pais + ")\n";
+    texto += "Competidores:\n";
     
+    for (Competidor c : competidores) {
+        texto += " - " + c.obtenerDatos() + "\n";
     }
     
-    public String obtenerDatosEquipo(){
-    
+    return texto;
+   }
+   
+    public String getNombre() {
+        return nombre;
     }
 }
