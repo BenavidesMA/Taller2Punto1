@@ -4,6 +4,8 @@
 
 package Vista;
 import Modelo.Competencia;
+import Modelo.CompetidorNoReconocido;
+import Modelo.CompetidorReconocido;
 import Modelo.Competidor;
 import Modelo.Equipo;
 /**
