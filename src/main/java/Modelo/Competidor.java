@@ -53,6 +53,18 @@ public class Competidor {
         return puntos;
     }
 
+    public int getRankingMundial() {
+        return rankingMundial;
+    }
+
+    public int getEdad() {
+        return edad;
+    }
+
+    public String getPais() {
+        return pais;
+    }
+ 
     public void setPuntos(int puntos) {
         this.puntos = puntos;
     }
