@@ -42,6 +42,6 @@ public class CompetenciaTest {
         assertTrue(reporte.contains("Team Colombia"));
         assertTrue(reporte.contains("Miguel"));
         assertTrue(reporte.contains("Colombia"));
-        assertTrue(c1.getRankingMundial() < 10); // El ranking debe mejorar
+        assertTrue(c1.getRankingMundial() < 10); // (El ranking deberia mejorar)
     }
 }
